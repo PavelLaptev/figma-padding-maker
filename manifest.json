@@ -1,5 +1,5 @@
 {
-  "name": "Padding Maker",
+  "name": "Umarm: Frame & section padding",
   "id": "1557727306689789354",
   "api": "1.0.0",
   "main": "code.js",
@@ -13,5 +13,13 @@
     "allowedDomains": [
       "none"
     ]
-  }
+  },
+  "parameters": [
+    {
+      "name": "Padding Amount",
+      "key": "paddingAmount",
+      "description": "Enter the padding amount (e.g., 16, 20, 24)",
+      "allowFreeform": true
+    }
+  ]
 }

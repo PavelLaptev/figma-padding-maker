@@ -1,7 +1,7 @@
 {
-  "name": "Padding-Maker",
+  "name": "umarm",
   "version": "1.0.0",
-  "description": "Your Figma Plugin",
+  "description": "A Figma plugin that adds padding inside frames and sections. No UI - fully parameter-based plugin",
   "main": "code.js",
   "scripts": {
     "build": "tsc -p tsconfig.json",
